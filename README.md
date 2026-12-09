@@ -46,6 +46,23 @@ normal player, with seeking, speed controls, captions and so on.
 It keeps extra query parameters such as `t=`, and it runs on `www.`, `m.` and
 bare `youtube.com`.
 
+## When YouTube forces the Shorts page
+
+Since December 2026, YouTube's servers redirect `/watch?v=<ID>` back to
+`/shorts/<ID>` for some signed-in accounts. Signed out, the watch page still
+works. A script can't get around this redirect, and the embed player
+(`/embed/<ID>`) fails with "Error 153" when opened directly.
+
+The script detects this: if a redirect comes straight back to the same Short,
+it stops redirecting in that browser for 12 hours, then tries again in case
+YouTube reverts the change. While you're on the Shorts page it adds a control
+bar along the bottom of the video, shown while the pointer is over it:
+
+- play/pause
+- a seek bar with the current time and duration
+- playback speed, 0.25x to 3x, remembered for later Shorts
+- **Full**: fullscreen with the browser's own video controls
+
 ## Uninstall
 
 Open the Tampermonkey dashboard and delete **YouTube Shorts → Regular Watch
