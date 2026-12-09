@@ -1,9 +1,13 @@
 // ==UserScript==
 // @name         YouTube Shorts → Regular Watch Page
 // @namespace    https://github.com/MonkeeSage/yt-short-to-full
-// @version      1.2.0
+// @version      1.2.1
 // @description  Opens YouTube Shorts (/shorts/ID) on the regular watch page (/watch?v=ID), or adds seek/speed/fullscreen controls to the Shorts player when YouTube forces /shorts/.
 // @author       MonkeeSage
+// @homepageURL  https://github.com/MonkeeSage/yt-short-to-full
+// @supportURL   https://github.com/MonkeeSage/yt-short-to-full/issues
+// @updateURL    https://raw.githubusercontent.com/MonkeeSage/yt-short-to-full/main/yt-short-to-full.user.js
+// @downloadURL  https://raw.githubusercontent.com/MonkeeSage/yt-short-to-full/main/yt-short-to-full.user.js
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
 // @match        https://m.youtube.com/*
